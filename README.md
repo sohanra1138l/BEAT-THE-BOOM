@@ -30,5 +30,5 @@ Set up your game before the timer begins:
 Designed & Built by SR Creations | RV University:
 Sohan Raaj, Yashaswini N, Pathan Faizan Khan, Skanda S Simha, Yashaswini M K.
 
----
-Bad but dumb songs is a strong barrier for first kiss. Track 13.
+
+
